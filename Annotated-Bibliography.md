@@ -1,4 +1,5 @@
-#### Our most recent updated annotated version will be available here > https://docs.google.com/document/d/17hwnwt8UgiWN3tyDu46WGcPvh2ceg-AV0pNleweqQ0w/edit
+#### Our most recent updated annotated version will be available here:
+ https://docs.google.com/document/d/17hwnwt8UgiWN3tyDu46WGcPvh2ceg-AV0pNleweqQ0w/edit
 
 ### We will utilize the sources listed below in an APA format, to support and conclude our problem statement for the BOHEMIA project. 
 
