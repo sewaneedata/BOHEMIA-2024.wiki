@@ -1,6 +1,6 @@
 # Summary of Project
 ***
-We will analyze data collected by the Broad One Health Endectocide-based Malaria Intervention in Africa (BOHEMIA) and examine the efficacy of bed nets as a means to reduce malaria cases in Kenya and Mozambique.
+We will analyze data collected by the Broad One Health Endectocide-based Malaria Intervention in Africa (BOHEMIA) and examine the efficacy of bed nets as a means to reduce malaria cases in Kenya.
 
 # Project Contributors
 - Linn Lett Moe C'27
